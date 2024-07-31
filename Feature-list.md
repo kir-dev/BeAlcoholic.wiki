@@ -19,6 +19,7 @@
 * Akció hirdetése
 
 ## Could have features
+* Poszt/drinkAction/event reportolás (email értesítés adminoknak)
 * Achievementek
 * Top 3 achivement profilra
 * Térkép (események, akciók)
